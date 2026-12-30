@@ -10,7 +10,7 @@ def add(a:int,b:int)->int:
 @mcp.tool
 def random_number(min_val:int=1,max_val:int=100)->int:
     '''Generate Random Number Within Range'''
-    return random.randinit(min_val,max_val)
+    return random.randint(min_val,max_val)
 @mcp.resource("info://server")
 def server_info()->str:
     '''Provide info about this server'''
